@@ -5,7 +5,7 @@ altgraph==0.17.5
 bottle==0.13.4
 cffi==2.1.1
 clr_loader==0.3.1
-packaging==26.3
+packaging==26.4
 pefile==2024.8.26
 proxy_tools==0.1.0
 pycparser==3.1
