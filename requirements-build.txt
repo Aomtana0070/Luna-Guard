@@ -2,7 +2,7 @@
 # Keep transitive pins in sync with the tested packaging environment.
 -r requirements.txt
 altgraph==0.17.5
-bottle==0.13.4
+bottle==0.13.5
 cffi==2.1.1
 clr_loader==0.3.1
 packaging==26.3
